@@ -36,7 +36,7 @@ Create `instagram/posts/YYYY-MM-DD/` (the Monday's date). The week holds:
 - Run the `compliance-reviewer` and the `voice-reviewer` on each post file, at the same time.
 - Rewrite anything either reviewer fails, then run that reviewer again. Two rounds at most; if a piece still fails, leave it `drafted` and list the open problem in the summary for Ella.
 - Record the result in each file's `checks` line, and set passed files to `checked`.
-- Apply "Could be better" suggestions where they clearly help.
+- Rewrite only what failed. Leave borderline lines and "Could be better" suggestions as they are, and list them for Ella in the summary. Her voice is not to be sanded down.
 
 ## 4. Design
 
@@ -58,10 +58,12 @@ Follow `design/README.md`.
   - **Finished slides:** where the images are, shown or linked, for her to look through;
   - **Photos needed:** any photo she must save into the `design` folder before a photo post can be built;
   - **For Ella to confirm:** every piece with `clinical_content: not confirmed`, with the activities listed, so she can confirm or replace them. These stay `drafted` until she does;
-  - anything a reviewer flagged as unsure, and any open problem;
+  - **Notes for Ella:** the reviewers' borderline lines and optional suggestions, at most a few per post, and any open problem;
   - roughly how long the week's making should take her.
 
 ## 6. Hand over
+
+First build the review page for the week: `powershell -File review\build-review.ps1 -Pack <the week's folder>`. Look at it, then give Ella the link to `review.html` in that folder.
 
 - Tell Ella the pack is ready, in three or four lines, with a link to the `README.md`, and show her the finished slides.
 - Wait. When she says which pieces are approved, set those to `approved` and save the week to GitHub with a short description.

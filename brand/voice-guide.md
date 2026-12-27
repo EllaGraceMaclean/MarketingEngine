@@ -46,6 +46,8 @@ Source: the practice website, read 26 December 2026. Entries marked (draft) were
 
 ## Words she does not use
 
+Judged by meaning, not by the word appearing. "It is not about fixing something that is wrong" is fine, because it rejects the idea. The list is about not using these words in their own right.
+
 - fix, cure, heal, transform, breakthrough, game changer, hack, secret, miracle.
 - naughty, bad, lazy, defiant, attention seeking (except when quoting what a child says about themselves, in order to reframe it).
 - meltdown as a headline word; "big emotions" or "big feelings" is preferred.
@@ -57,8 +59,8 @@ Source: the practice website, read 26 December 2026. Entries marked (draft) were
 ## Tone rules
 
 - Reassure before explaining. A school suggesting OT "is not a judgement of your child or your parenting".
-- No fear. Never suggest something will get worse without therapy.
-- No promises. Say what the work addresses, not what it will achieve.
+- No obvious fear or pressure. Explaining why something matters is fine.
+- No promises of results. Observations are fine ("change often shows up first in the body").
 - Respect the reader's intelligence: give the reasoning, not just the tip.
 - Local and personal where it fits: the Eastern Suburbs, the schools, running the path from Vaucluse, the dog at Rose Bay.
 - Quiet confidence. State things plainly; do not hedge every line, and do not hype any line.
@@ -120,3 +122,4 @@ These may be placed inside a longer piece, but the line itself is not reworded, 
 
 - 26 December 2026: first version, drawn from the website.
 - 26 December 2026: after the first test of the reviewers: when "we" is allowed; "deep pressure" added; how to use website lines; speaking pace; lengths.
+- 27 December 2026: recalibrated to Ella's standard: words judged by meaning; observations and explanations are not promises or fear.

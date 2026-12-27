@@ -2,6 +2,7 @@
 
 Everything needed to open the account with a full grid. Nothing here is approved yet; every post is `drafted` until Ella says otherwise.
 
+- [Review page](review.html): every post as it will look, with captions to copy. Open it in your browser.
 - [Profile wording](profile.md): handle options, name field, bio, link, settings, highlights.
 - `posts/`: the wording, caption and hashtags for each of the 12 posts.
 - `design/`: the finished images, named after each post, and five highlight covers.
@@ -62,6 +63,11 @@ Round 2, after the rewrites:
 - 10 passed voice. Compliance holds it only because slides 3 and 4 are Claude's wording and await Ella (rule E5).
 - Posts 01, 02, 03, 08, 09, 11 and 12 are now marked `checked`. Posts 04, 05, 06, 07 and 10 stay `drafted`.
 
+Round 3, 27 December 2026, after recalibrating to Ella's standard and restoring her wording in 02, 08, 09 and 10:
+- 02, 03, 08, 09 and 12 passed both reviewers with no notes of concern.
+- 10 passed voice. Compliance holds it only until Ella confirms two lines on slide 3 ("A hand needs a steady body." and "The hand works at the end of all of that.").
+- A planted test post full of sales tactics (scarcity, a guarantee, a testimonial, "I can fix that") was failed by both reviewers on every line, so the obvious things are still caught.
+
 ## Three things for Ella to decide
 
 These are "unsure" items the reviewers raised that only Ella can settle.
@@ -72,4 +78,4 @@ These are "unsure" items the reviewers raised that only Ella can settle.
 
 ## A note about the website
 
-Several lines the reviewers failed were taken word for word from the practice website: "change often shows up first in the body... before it shows up in handwriting or schoolwork", "It isn't about fixing something that is wrong", and "Each avoided moment is a missed opportunity, and they accumulate quietly". The checklist in `brand/compliance.md` is stricter than the website in places. Ella may want to look at those lines on the site, or loosen the checklist if she judges them fine.
+Three lines the reviewers failed in round 1 were taken word for word from the practice website. On 27 December 2026 Ella confirmed those lines are fine and that the reviewers were too sensitive. The checklist, the voice guide and both reviewers were recalibrated to her standard (see "The standard" in `brand/compliance.md`), and her original wording was restored in posts 02, 08, 09 and 10.

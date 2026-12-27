@@ -44,7 +44,7 @@ Behaviour is the surface. The work happens in the layers underneath it.
 
 Handwriting, restlessness, big reactions, the child who knows it but cannot show it. These look like different challenges. Underneath, they usually share a root. The body and nervous system are still developing the foundations for sitting, writing, attending and settling.
 
-So that is where I begin. Each layer supports the next, which is why I work with the body before the handwriting or the schoolwork.
+So that is where I begin. Each layer supports the next, so change often shows up first in the body, before it shows up in handwriting or schoolwork.
 
 Most families arrive without a diagnosis, simply with a child who is finding something harder than it should be.
 

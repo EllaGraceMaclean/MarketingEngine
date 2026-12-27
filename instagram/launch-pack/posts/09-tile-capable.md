@@ -31,7 +31,7 @@ You know what your child can do. Somewhere between knowing and showing, it gets 
 
 A child who knows the answer but cannot get it onto the page is rarely short of ability. More often, the task is costing their body more than it should: to sit, to hold the pencil, to stay with it.
 
-When sitting and holding the pencil take less effort, many children have more left over for showing what they know.
+When sitting and holding the pencil take less effort, there is more left over for showing what they know.
 
 ## Closing line
 

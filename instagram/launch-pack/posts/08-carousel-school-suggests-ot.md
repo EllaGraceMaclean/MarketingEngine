@@ -43,7 +43,7 @@ When a school suggests occupational therapy, it can land heavily.
 
 It is not a judgement of your child or your parenting. It means someone has noticed your child is working hard to keep up, and would like them to be supported.
 
-Occupational therapy is for any child who is finding part of their day harder than it needs to be, with or without a diagnosis. It does not mean something is wrong. It is about supporting how a child grows, moves, learns and feels.
+Occupational therapy is for any child who is finding part of their day harder than it needs to be, with or without a diagnosis. It is not about fixing something that is wrong. It is about supporting how a child grows, moves, learns and feels.
 
 I work directly with educators and learning support, so home and school share one plan.
 

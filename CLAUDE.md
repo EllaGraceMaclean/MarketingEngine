@@ -38,7 +38,8 @@ Ella is an occupational therapist, not a programmer. Explain in plain language, 
 - Step 2: the eight commands in `/.claude/skills` and the two reviewers in `/.claude/agents`. `/instagram/posts/sample-week` is a test pack, not for publishing.
 - The slide kit in `/design`: Claude designs finished carousel, text tile and photo slides and exports them as images. Canva is optional.
 - The Instagram launch pack in `/instagram/launch-pack`: profile wording, 12 posts and highlight covers, awaiting Ella's approval, photos and clinical confirmation.
-- Not yet built: the free guide, the ads.
+- The review page: `review/build-review.ps1` builds `review.html` inside a pack folder, showing every post with its images, caption and status. Rebuild it whenever a pack changes: `powershell -File review\build-review.ps1 -Pack <pack folder>`. It only shows posts; it does not publish.
+- Not yet built: the free guide, the ads, a publish button.
 
 ## The commands
 
