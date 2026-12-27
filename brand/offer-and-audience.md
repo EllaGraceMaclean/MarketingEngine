@@ -91,6 +91,7 @@ Source: the practice website, read 26 December 2026. When the website changes, c
 
 - January intensives start 11 January 2027.
 - Holiday intensives follow an assessment.
+- Sessions can be booked across the school term, before, during and after school hours, and in the holidays.
 
 ## Who we speak to
 

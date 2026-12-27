@@ -8,6 +8,7 @@ How finished Instagram slides are made in this repository. Claude builds each po
 |---|---|
 | `template.html` | The layouts, the colours and fonts from `brand/brand-guide.md`, and the drawing library. One example of every slide type. |
 | `export-slides.ps1` | Turns each slide in an HTML file into a 1080 by 1350 PNG. |
+| `assemble.sh` | Builds a complete slide file from a fragment holding only the slides, so the layouts and drawings always come from the template. `sh design/assemble.sh <fragment> <output> "Title"` |
 
 ## Making a post's slides
 

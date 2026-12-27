@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>10-carousel-handwriting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --terracotta: #C0392B;
+    --terracotta-deep: #8E2A1F;
+    --brown: #3A1A12;
+    --charcoal: #352F2D;
+    --blush-1: #FFF6F4;
+    --blush-2: #F0E3DF;
+    --blush-3: #E2CDC7;
+    --pink: #F3D3D0;
+    --rose: #E8AFA9;
+    --taupe: #C9ADA5;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #d9d2cf; display: flex; flex-wrap: wrap; gap: 40px; padding: 40px; }
+  body.single { background: var(--blush-1); display: block; padding: 0; gap: 0; }
+  .slide {
+    width: 1080px; height: 1350px; position: relative; overflow: hidden; flex: none;
+    background: var(--blush-1); padding: 112px 96px 0;
+    font-family: "Newsreader", Georgia, serif; color: var(--charcoal);
+  }
+  body.single .slide { display: none; }
+  body.single .slide.on { display: block; }
+  .label {
+    font-family: "Instrument Sans", system-ui, sans-serif; font-weight: 600;
+    font-size: 25px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--terracotta);
+    display: flex; align-items: center; gap: 22px;
+  }
+  .label::before { content: ""; width: 56px; height: 2px; background: var(--terracotta); }
+  h2 {
+    font-family: "Instrument Sans", system-ui, sans-serif; font-weight: 500;
+    font-size: 80px; line-height: 1.08; letter-spacing: -0.015em; color: var(--terracotta);
+    margin: 40px 0 0; max-width: 880px; text-wrap: balance;
+  }
+  p { font-size: 41px; line-height: 1.36; margin: 34px 0 0; max-width: 840px; text-wrap: pretty; }
+  .art { position: absolute; left: 0; bottom: 96px; width: 1080px; height: 600px; }
+  .foot {
+    position: absolute; left: 96px; right: 96px; bottom: 56px; display: flex; justify-content: space-between;
+    font-family: "Instrument Sans", system-ui, sans-serif; font-size: 25px; color: #B79A92;
+  }
+  .foot .mark { color: var(--terracotta); font-weight: 500; font-size: 28px; }
+  /* text-only slides */
+  .slide.text { display: flex; flex-direction: column; justify-content: center; padding-bottom: 120px; }
+  body.single .slide.text { display: none; }
+  body.single .slide.text.on { display: flex; }
+  .slide.text h2 { font-size: 96px; }
+  .slide.text p { font-size: 46px; margin-top: 44px; }
+  .slide.alt { background: var(--blush-2); }
+  .slide.close { background: var(--terracotta); color: #fff; }
+  .slide.close .label, .slide.close h2 { color: #fff; }
+  .slide.close .label::before { background: #fff; }
+  .slide.close p { color: #fff; opacity: 0.94; }
+  .slide.close .foot, .slide.close .foot .mark { color: #fff; }
+  .steps { margin-top: 56px; display: grid; gap: 22px; max-width: 840px; }
+  .steps div {
+    font-family: "Instrument Sans", system-ui, sans-serif; font-size: 38px; color: var(--brown);
+    padding: 26px 34px; background: var(--blush-1); border-radius: 22px; display: flex; gap: 24px; align-items: baseline;
+  }
+  .steps span { color: var(--terracotta); font-weight: 600; font-size: 26px; letter-spacing: 0.1em; }
+  /* text tile: one line, twenty words or fewer */
+  .slide.tile h2 { font-size: 92px; line-height: 1.12; max-width: 860px; }
+  /* photo with a line across the top: set the photo as background-image on the section */
+  .slide.photo { background-size: cover; background-position: center; padding-top: 96px; }
+  .slide.photo::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 620px; background: linear-gradient(to bottom, rgba(58,26,18,0.72), rgba(58,26,18,0)); }
+  .slide.photo::after { content: ""; position: absolute; inset: auto 0 0 0; height: 260px; background: linear-gradient(to top, rgba(58,26,18,0.55), rgba(58,26,18,0)); }
+  .slide.photo h2 { position: relative; color: #fff; font-size: 68px; line-height: 1.14; margin: 0; max-width: 860px; }
+  .slide.photo .foot { z-index: 1; }
+  .slide.photo .foot, .slide.photo .foot .mark { color: #fff; }
+</style>
+</head>
+<body>
+
+<!-- Shared drawings -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- school bag, sits on y=520 -->
+    <g id="bag">
+      <path d="M355 354 Q385 306 415 354" fill="none" stroke="#3A1A12" stroke-width="11" stroke-linecap="round"/>
+      <path d="M466 384 Q502 452 482 516" fill="none" stroke="#3A1A12" stroke-width="11" stroke-linecap="round"/>
+      <rect x="300" y="350" width="170" height="170" rx="42" fill="#C0392B"/>
+      <path d="M322 402 H448" stroke="#F3D3D0" stroke-width="5" stroke-linecap="round"/>
+      <rect x="325" y="430" width="120" height="72" rx="20" fill="#8E2A1F"/>
+      <path d="M352 452 H418" stroke="#C0392B" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <!-- shoe, toe to the right, sits on y=0 -->
+    <g id="shoe">
+      <path d="M0 0 V-30 Q0 -40 12 -40 H26 Q34 -24 56 -20 Q72 -17 72 0 Z" fill="#3A1A12"/>
+      <path d="M0 -6 H72" stroke="#F3D3D0" stroke-width="4"/>
+    </g>
+    <!-- child at a desk, side on -->
+    <g id="deskchild">
+      <!-- chair -->
+      <rect x="318" y="246" width="16" height="150" rx="8" fill="#C9ADA5"/>
+      <rect x="318" y="382" width="166" height="16" rx="8" fill="#C9ADA5"/>
+      <rect x="328" y="396" width="12" height="124" fill="#C9ADA5"/>
+      <rect x="462" y="396" width="12" height="124" fill="#C9ADA5"/>
+      <!-- legs -->
+      <rect x="392" y="346" width="160" height="42" rx="21" fill="#3A1A12"/>
+      <rect x="512" y="350" width="40" height="160" rx="20" fill="#3A1A12"/>
+      <rect x="508" y="494" width="76" height="28" rx="14" fill="#8E2A1F"/>
+      <!-- body -->
+      <rect x="352" y="240" width="104" height="146" rx="44" fill="#C0392B"/>
+      <!-- head -->
+      <circle cx="408" cy="186" r="50" fill="#3A1A12"/>
+      <circle cx="417" cy="194" r="42" fill="#D6A083"/>
+      <!-- desk -->
+      <rect x="566" y="318" width="14" height="202" fill="#C9ADA5"/>
+      <rect x="812" y="318" width="14" height="202" fill="#C9ADA5"/>
+      <rect x="540" y="300" width="312" height="20" rx="10" fill="#3A1A12"/>
+      <rect x="600" y="291" width="120" height="9" rx="3" fill="#FFFFFF" stroke="#E2CDC7" stroke-width="2"/>
+      <rect x="752" y="268" width="76" height="32" rx="6" fill="#F3D3D0"/>
+      <rect x="760" y="244" width="60" height="24" rx="6" fill="#E8AFA9"/>
+      <!-- arm and pencil -->
+      <path d="M432 282 Q500 338 600 284" fill="none" stroke="#C0392B" stroke-width="32" stroke-linecap="round"/>
+      <path d="M432 282 Q500 338 600 284" fill="none" stroke="#8E2A1F" stroke-width="2" opacity="0.25"/>
+      <circle cx="606" cy="280" r="16" fill="#D6A083"/>
+      <path d="M612 290 L640 236" stroke="#3A1A12" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <!-- child sitting on the floor, knees up, head down; centred on x=470, floor contact y=545 -->
+    <g id="floorchild">
+      <rect x="402" y="300" width="136" height="200" rx="54" fill="#C0392B"/>
+      <rect x="418" y="384" width="46" height="150" rx="23" fill="#3A1A12"/>
+      <rect x="476" y="384" width="46" height="150" rx="23" fill="#3A1A12"/>
+      <rect x="396" y="368" width="148" height="38" rx="19" fill="#C0392B" stroke="#8E2A1F" stroke-opacity="0.35" stroke-width="3"/>
+      <circle cx="470" cy="322" r="54" fill="#3A1A12"/>
+      <rect x="404" y="518" width="66" height="28" rx="14" fill="#8E2A1F"/>
+      <rect x="474" y="518" width="62" height="28" rx="14" fill="#FFFFFF" stroke="#E2CDC7" stroke-width="3"/>
+    </g>
+    <!-- hallway: wall, skirting, floor -->
+    <g id="hall">
+      <rect x="0" y="476" width="1080" height="124" fill="#F0E3DF"/>
+      <rect x="0" y="462" width="1080" height="14" fill="#E2CDC7"/>
+    </g>
+    <!-- adult sitting on the floor, knees up; centred on x=420, floor contact y=548 -->
+    <g id="flooradult">
+      <rect x="352" y="120" width="136" height="150" rx="50" fill="#8E2A1F"/>
+      <rect x="330" y="214" width="180" height="290" rx="66" fill="#E8AFA9"/>
+      <rect x="352" y="346" width="58" height="190" rx="29" fill="#3A1A12"/>
+      <rect x="430" y="346" width="58" height="190" rx="29" fill="#3A1A12"/>
+      <path d="M344 268 Q318 340 381 352" fill="none" stroke="#E8AFA9" stroke-width="36" stroke-linecap="round"/>
+      <path d="M496 268 Q522 340 459 352" fill="none" stroke="#E8AFA9" stroke-width="36" stroke-linecap="round"/>
+      <circle cx="382" cy="352" r="19" fill="#EDC4AC"/>
+      <circle cx="458" cy="352" r="19" fill="#EDC4AC"/>
+      <circle cx="420" cy="152" r="60" fill="#8E2A1F"/>
+      <circle cx="427" cy="168" r="47" fill="#EDC4AC"/>
+      <rect x="336" y="518" width="78" height="30" rx="15" fill="#3A1A12"/>
+      <rect x="426" y="518" width="78" height="30" rx="15" fill="#3A1A12"/>
+    </g>
+  </defs>
+</svg>
+
+<!-- 1 -->
+<section class="slide" data-n="1">
+  <div class="label">Underneath the behaviour</div>
+  <h2>Handwriting is rarely about the hand.</h2>
+  <p>Often the challenge is in the foundations underneath it.</p>
+  <svg class="art" viewBox="0 0 1080 600">
+    <rect x="0" y="520" width="1080" height="80" fill="#F0E3DF"/>
+    <rect x="80" y="518" width="920" height="5" rx="2" fill="#E2CDC7"/>
+    <use href="#deskchild" transform="translate(-40 0)"/>
+  </svg>
+  <div class="foot"><span class="mark">Integrate &amp; Regulate</span><span>1 / 5</span></div>
+</section>
+<section class="slide text alt" data-n="2">
+  <div class="label">What you see</div>
+  <h2>Messy or effortful writing.</h2>
+  <p>A tight pencil grip, tiring quickly at the desk, avoiding drawing and cutting.</p>
+  <div class="foot"><span></span><span>2 / 5</span></div>
+</section>
+<section class="slide" data-n="3">
+  <div class="label">Underneath it</div>
+  <h2>A hand needs a steady body.</h2>
+  <p>Posture, balance and both sides of the body working together come first. The hand works at the end of all of that.</p>
+  <svg class="art" viewBox="0 0 1080 600">
+    <rect x="0" y="520" width="1080" height="80" fill="#F0E3DF"/>
+    <rect x="80" y="518" width="920" height="5" rx="2" fill="#E2CDC7"/>
+    <use href="#deskchild" transform="translate(-40 0)"/>
+  </svg>
+  <div class="foot"><span></span><span>3 / 5</span></div>
+</section>
+<section class="slide text alt" data-n="4">
+  <div class="label">Where the work begins</div>
+  <h2>I start with the body, then the pencil.</h2>
+  <p>I look at posture, balance and how both sides of the body work together, before I look at the grip.</p>
+  <div class="foot"><span></span><span>4 / 5</span></div>
+</section>
+<section class="slide text close" data-n="5">
+  <div class="label">Integrate &amp; Regulate</div>
+  <h2>I work from the foundations up.</h2>
+  <p>I work with children aged two to nine, at home and at school, in the Eastern Suburbs.</p>
+  <div class="foot"><span class="mark">Integrate &amp; Regulate Occupational Therapy</span><span>5 / 5</span></div>
+</section>
+
+<script>
+  const n = new URLSearchParams(location.search).get('s');
+  if (n) {
+    document.body.classList.add('single');
+    document.querySelector('.slide[data-n="' + n + '"]').classList.add('on');
+  }
+</script>
+</body>
+</html>
