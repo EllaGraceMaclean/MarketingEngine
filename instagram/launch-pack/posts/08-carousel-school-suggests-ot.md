@@ -31,7 +31,7 @@ A school suggesting OT is not a judgement; it means someone has noticed a child 
 
 ## Drawings
 
-- Slides 1 and 3: `deskchild` from the library.
+- Slide 1: `design/art/bag-shoes-chair.png`. Slide 3: `design/art/teacher-child.png`. Painted illustrations made with Canva.
 
 ## Finished slides
 

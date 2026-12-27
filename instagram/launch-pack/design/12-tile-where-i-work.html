@@ -42,6 +42,9 @@
   }
   p { font-size: 41px; line-height: 1.36; margin: 34px 0 0; max-width: 840px; text-wrap: pretty; }
   .art { position: absolute; left: 0; bottom: 96px; width: 1080px; height: 600px; }
+  /* Painted illustrations from design/art (made with Canva). The slide takes the painting's own background colour and the edges fade, so no box shows. */
+  .slide.illus { background: #FBECE8; }
+  img.art { left: 90px; bottom: 100px; width: 900px; height: auto; -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 62%, transparent 100%); }
   .foot {
     position: absolute; left: 96px; right: 96px; bottom: 56px; display: flex; justify-content: space-between;
     font-family: "Instrument Sans", system-ui, sans-serif; font-size: 25px; color: #B79A92;
@@ -158,10 +161,11 @@
 </svg>
 
 <!-- 1 -->
-<section class="slide text alt" data-n="1">
+<section class="slide illus" data-n="1">
   <div class="label">Where I work</div>
   <h2>At home and at school, in the Eastern Suburbs.</h2>
   <p>Including Watsons Bay, Bondi and Darling Point.</p>
+  <img class="art" src="../../../design/art/home-visit.png" alt="">
   <div class="foot"><span class="mark">Integrate &amp; Regulate</span><span></span></div>
 </section>
 

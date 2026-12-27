@@ -2,7 +2,7 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<title>Sample carousel: Holding it together at school</title>
+<title>04-carousel-holding-it-together</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
@@ -42,6 +42,9 @@
   }
   p { font-size: 41px; line-height: 1.36; margin: 34px 0 0; max-width: 840px; text-wrap: pretty; }
   .art { position: absolute; left: 0; bottom: 96px; width: 1080px; height: 600px; }
+  /* Painted illustrations from design/art (made with Canva). The slide takes the painting's own background colour and the edges fade, so no box shows. */
+  .slide.illus { background: #FBECE8; }
+  img.art { left: 90px; bottom: 100px; width: 900px; height: auto; -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 62%, transparent 100%); }
   .foot {
     position: absolute; left: 96px; right: 96px; bottom: 56px; display: flex; justify-content: space-between;
     font-family: "Instrument Sans", system-ui, sans-serif; font-size: 25px; color: #B79A92;
@@ -65,6 +68,15 @@
     padding: 26px 34px; background: var(--blush-1); border-radius: 22px; display: flex; gap: 24px; align-items: baseline;
   }
   .steps span { color: var(--terracotta); font-weight: 600; font-size: 26px; letter-spacing: 0.1em; }
+  /* text tile: one line, twenty words or fewer */
+  .slide.tile h2 { font-size: 92px; line-height: 1.12; max-width: 860px; }
+  /* photo with a line across the top: set the photo as background-image on the section */
+  .slide.photo { background-size: cover; background-position: center; padding-top: 96px; }
+  .slide.photo::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 620px; background: linear-gradient(to bottom, rgba(58,26,18,0.72), rgba(58,26,18,0)); }
+  .slide.photo::after { content: ""; position: absolute; inset: auto 0 0 0; height: 260px; background: linear-gradient(to top, rgba(58,26,18,0.55), rgba(58,26,18,0)); }
+  .slide.photo h2 { position: relative; color: #fff; font-size: 68px; line-height: 1.14; margin: 0; max-width: 860px; }
+  .slide.photo .foot { z-index: 1; }
+  .slide.photo .foot, .slide.photo .foot .mark { color: #fff; }
 </style>
 </head>
 <body>
@@ -130,96 +142,8 @@
       <rect x="0" y="476" width="1080" height="124" fill="#F0E3DF"/>
       <rect x="0" y="462" width="1080" height="14" fill="#E2CDC7"/>
     </g>
-  </defs>
-</svg>
-
-<!-- 1 -->
-<section class="slide" data-n="1">
-  <div class="label">Underneath the behaviour</div>
-  <h2>Holding it together at school. Falling apart at home.</h2>
-  <p>There is a reason for the order.</p>
-  <svg class="art" viewBox="0 0 1080 600">
-    <rect x="0" y="520" width="1080" height="80" fill="#F0E3DF"/>
-    <rect x="640" y="40" width="300" height="480" rx="14" fill="#F0E3DF" stroke="#E2CDC7" stroke-width="5"/>
-    <rect x="700" y="84" width="200" height="170" rx="10" fill="none" stroke="#E2CDC7" stroke-width="5"/>
-    <rect x="700" y="296" width="200" height="184" rx="10" fill="none" stroke="#E2CDC7" stroke-width="5"/>
-    <circle cx="668" cy="286" r="13" fill="#C0392B"/>
-    <rect x="80" y="518" width="920" height="5" rx="2" fill="#E2CDC7"/>
-    <use href="#bag" transform="translate(-70 0)"/>
-    <use href="#shoe" transform="translate(452 520)"/>
-    <use href="#shoe" transform="translate(548 520) rotate(-14)"/>
-  </svg>
-  <div class="foot"><span class="mark">Integrate &amp; Regulate</span><span>1 / 7</span></div>
-</section>
-
-<!-- 2 -->
-<section class="slide" data-n="2">
-  <div class="label">What you see</div>
-  <h2>A good day, according to school.</h2>
-  <p>Then the car door closes, or the front door opens, and everything spills over.</p>
-  <svg class="art" viewBox="0 0 1080 600">
-    <rect x="0" y="520" width="1080" height="80" fill="#F0E3DF"/>
-    <rect x="80" y="518" width="920" height="5" rx="2" fill="#E2CDC7"/>
-    <use href="#deskchild" transform="translate(-40 0)"/>
-  </svg>
-  <div class="foot"><span></span><span>2 / 7</span></div>
-</section>
-
-<!-- 3 -->
-<section class="slide" data-n="3">
-  <div class="label">What you see</div>
-  <h2>It can feel personal.</h2>
-  <p>It is not about you, and it is not about what happened in the car.</p>
-  <svg class="art" viewBox="0 0 1080 600">
-    <g transform="translate(-135 -150) scale(1.25)">
-    <use href="#hall"/>
-    <g transform="translate(-10 26) rotate(-7 385 435)"><use href="#bag"/></g>
-    <use href="#floorchild" transform="translate(70 0)"/>
-    <use href="#shoe" transform="translate(680 552) rotate(-22) scale(0.9)"/>
-    </g>
-  </svg>
-  <div class="foot"><span></span><span>3 / 7</span></div>
-</section>
-
-<!-- 4 -->
-<section class="slide" data-n="4">
-  <div class="label">Underneath it</div>
-  <h2>A school day asks a great deal of a body.</h2>
-  <p>Sitting still, filtering out noise, following instructions, staying composed. For some children each of these takes real effort.</p>
-  <svg class="art" viewBox="0 0 1080 600">
-    <rect x="0" y="520" width="1080" height="80" fill="#F0E3DF"/>
-    <rect x="80" y="518" width="920" height="5" rx="2" fill="#E2CDC7"/>
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="9">
-      <path d="M232 190 q-44 44 0 88" stroke="#E8AFA9"/>
-      <path d="M190 156 q-78 78 0 156" stroke="#F3D3D0"/>
-      <path d="M150 122 q-112 112 0 224" stroke="#F0E3DF"/>
-      <path d="M560 96 l22 -24 l22 24 l22 -24 l22 24 l22 -24" stroke="#C0392B"/>
-      <path d="M900 150 q44 44 0 88" stroke="#E8AFA9"/>
-      <path d="M942 116 q78 78 0 156" stroke="#F3D3D0"/>
-      <path d="M640 180 q20 -26 40 0 t40 0 t40 0" stroke="#E2CDC7"/>
-      <path d="M300 96 h44 M322 74 v44" stroke="#C0392B"/>
-      <path d="M880 392 h36 M898 374 v36" stroke="#E8AFA9"/>
-      <path d="M428 60 q18 -22 36 0 t36 0" stroke="#E8AFA9"/>
-    </g>
-    <circle cx="250" cy="372" r="11" fill="#C0392B"/>
-    <circle cx="760" cy="96" r="13" fill="#E8AFA9"/>
-    <circle cx="980" cy="330" r="9" fill="#C0392B"/>
-    <circle cx="196" cy="62" r="9" fill="#E2CDC7"/>
-    <use href="#deskchild" transform="translate(-40 0)"/>
-  </svg>
-  <div class="foot"><span></span><span>4 / 7</span></div>
-</section>
-
-<!-- 5 -->
-<section class="slide" data-n="5">
-  <div class="label">Underneath it</div>
-  <h2>Home is where it is safe to stop.</h2>
-  <p>Many children let go where they feel safest. Falling apart with you can be a sign of trust.</p>
-  <svg class="art" viewBox="0 0 1080 600">
-    <g transform="translate(-59 -66) scale(1.11)">
-    <use href="#hall"/>
-    <!-- adult, knees up, centred on x=420 -->
-    <g>
+    <!-- adult sitting on the floor, knees up; centred on x=420, floor contact y=548 -->
+    <g id="flooradult">
       <rect x="352" y="120" width="136" height="150" rx="50" fill="#8E2A1F"/>
       <rect x="330" y="214" width="180" height="290" rx="66" fill="#E8AFA9"/>
       <rect x="352" y="346" width="58" height="190" rx="29" fill="#3A1A12"/>
@@ -233,13 +157,44 @@
       <rect x="336" y="518" width="78" height="30" rx="15" fill="#3A1A12"/>
       <rect x="426" y="518" width="78" height="30" rx="15" fill="#3A1A12"/>
     </g>
-    <use href="#floorchild" transform="translate(170 0)"/>
-    </g>
-  </svg>
+  </defs>
+</svg>
+
+<section class="slide illus" data-n="1">
+  <div class="label">Underneath the behaviour</div>
+  <h2>Holding it together at school. Falling apart at home.</h2>
+  <p>There is a reason for the order.</p>
+  <img class="art" src="../../../design/art/bag-shoes-floor.png" alt="">
+  <div class="foot"><span class="mark">Integrate &amp; Regulate</span><span>1 / 7</span></div>
+</section>
+<section class="slide illus" data-n="2">
+  <div class="label">What you see</div>
+  <h2>A good day, according to school.</h2>
+  <p>Then the car door closes, or the front door opens, and everything spills over.</p>
+  <img class="art" src="../../../design/art/child-desk-side.png" alt="">
+  <div class="foot"><span></span><span>2 / 7</span></div>
+</section>
+<section class="slide illus" data-n="3">
+  <div class="label">What you see</div>
+  <h2>It can feel personal.</h2>
+  <p>It is not about you, and it is not about what happened in the car.</p>
+  <img class="art" src="../../../design/art/child-floor-tired.png" alt="">
+  <div class="foot"><span></span><span>3 / 7</span></div>
+</section>
+<section class="slide illus" data-n="4">
+  <div class="label">Underneath it</div>
+  <h2>A school day asks a great deal of a body.</h2>
+  <p>Sitting still, filtering out noise, following instructions, staying composed. For some children each of these takes real effort.</p>
+  <img class="art" src="../../../design/art/child-desk-noise.png" alt="">
+  <div class="foot"><span></span><span>4 / 7</span></div>
+</section>
+<section class="slide illus" data-n="5">
+  <div class="label">Underneath it</div>
+  <h2>Home is where it is safe to stop.</h2>
+  <p>Many children let go where they feel safest. Falling apart with you can be a sign of trust.</p>
+  <img class="art" src="../../../design/art/parent-child-floor.png" alt="">
   <div class="foot"><span></span><span>5 / 7</span></div>
 </section>
-
-<!-- 6 -->
 <section class="slide text alt" data-n="6">
   <div class="label">Where to begin</div>
   <h2>The body first, then the conversation.</h2>
@@ -252,8 +207,6 @@
   <p>Before any questions about the day.</p>
   <div class="foot"><span></span><span>6 / 7</span></div>
 </section>
-
-<!-- 7 -->
 <section class="slide text close" data-n="7">
   <div class="label">Integrate &amp; Regulate</div>
   <h2>Curiosity for the behaviour. Compassion for the child.</h2>

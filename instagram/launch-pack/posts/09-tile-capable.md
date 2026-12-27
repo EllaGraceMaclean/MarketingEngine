@@ -17,7 +17,7 @@ Capable, but not showing it.
 
 ## Finished image
 
-`design/09-tile-capable-1.png`
+Painted illustration: `design/art/child-desk-thinking.png` (Canva). `design/09-tile-capable-1.png`
 
 ## The photo
 

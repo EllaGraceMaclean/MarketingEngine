@@ -28,7 +28,7 @@ Every family starts with the same assessment, then chooses how to continue.
 
 ## Finished slides
 
-`design/03-pinned-how-to-begin-1.png` to `-4.png`.
+Slide 1 carries the painted illustration `design/art/adult-child-blocks.png` (Canva). `design/03-pinned-how-to-begin-1.png` to `-4.png`.
 
 ## Caption
 

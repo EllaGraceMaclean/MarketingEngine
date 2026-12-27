@@ -31,7 +31,7 @@ Effortful handwriting usually points to the body's foundations, not the hand.
 
 ## Drawings
 
-- Slides 1 and 3: `deskchild` from the library.
+- Slide 1: `design/art/child-writing-back.png`. Slide 3: `design/art/child-desk-side.png`. Painted illustrations made with Canva.
 
 ## Finished slides
 

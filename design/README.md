@@ -63,3 +63,13 @@ Ella saves her photo into the post's `design` folder. Claude sets it as the back
 - A generated or stock image, which Claude cannot produce.
 - Reel covers made from a video frame.
 - Anything Ella wants to adjust by hand. The `canva.csv` in each week's folder still holds the slide text for that.
+
+## Painted illustrations (Canva)
+
+Ella chose the painted Canva style over the flat drawings on 27 December 2026. Finished paintings are kept in `design/art` and reused across posts.
+
+- **Making one.** Use the Canva connector's image generator. Always pass `child-writing-back` (Canva media id `MAHe5KzCohI`) as the reference image and ask for "exactly the same style as the reference", so every painting looks like the same hand. Ask for: flat hand-drawn crayon texture; terracotta red, deep brown, soft pink, dusty rose, warm skin; plain pale blush empty background; faces not visible; no text.
+- **Getting it full size.** The generator returns only a small preview. Create a Canva design from the image (brief: the image alone, full-bleed, nothing else), export that design as PNG at 1600 wide, download it into `design/art`.
+- **Using one.** Give the slide the class `slide illus` and place `<img class="art" src="...design/art/<name>.png" alt="">` where the drawing would go. The slide takes the painting's background colour and the edges fade.
+- **Rules.** No faces. Situations, not exercises: an activity a parent will copy still needs a real photo or video of Ella. Look at every painting for odd hands, extra limbs or stray marks before using it. The words on the slide always come from the slide kit, never from the image tool.
+- **Painted so far (27 December 2026):** launch posts 03, 04, 08, 09, 10 and 12. Post 02 keeps its three-layer diagram. Ella asked for pictures on posts that were text-only; a cover or single tile should carry a painting unless there is a reason not to.

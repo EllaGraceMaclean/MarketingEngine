@@ -42,6 +42,9 @@
   }
   p { font-size: 41px; line-height: 1.36; margin: 34px 0 0; max-width: 840px; text-wrap: pretty; }
   .art { position: absolute; left: 0; bottom: 96px; width: 1080px; height: 600px; }
+  /* Painted illustrations from design/art (made with Canva). The slide takes the painting's own background colour and the edges fade, so no box shows. */
+  .slide.illus { background: #FBECE8; }
+  img.art { left: 90px; bottom: 100px; width: 900px; height: auto; -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 62% 62% at 50% 50%, #000 62%, transparent 100%); }
   .foot {
     position: absolute; left: 96px; right: 96px; bottom: 56px; display: flex; justify-content: space-between;
     font-family: "Instrument Sans", system-ui, sans-serif; font-size: 25px; color: #B79A92;
@@ -158,15 +161,11 @@
 </svg>
 
 <!-- 1 -->
-<section class="slide" data-n="1">
+<section class="slide illus" data-n="1">
   <div class="label">Underneath the behaviour</div>
   <h2>Handwriting is rarely about the hand.</h2>
   <p>Often the challenge is in the foundations underneath it.</p>
-  <svg class="art" viewBox="0 0 1080 600">
-    <rect x="0" y="520" width="1080" height="80" fill="#F0E3DF"/>
-    <rect x="80" y="518" width="920" height="5" rx="2" fill="#E2CDC7"/>
-    <use href="#deskchild" transform="translate(-40 0)"/>
-  </svg>
+  <img class="art" src="../../../design/art/child-writing-back.png" alt="">
   <div class="foot"><span class="mark">Integrate &amp; Regulate</span><span>1 / 5</span></div>
 </section>
 <section class="slide text alt" data-n="2">
@@ -175,15 +174,11 @@
   <p>A tight pencil grip, tiring quickly at the desk, avoiding drawing and cutting.</p>
   <div class="foot"><span></span><span>2 / 5</span></div>
 </section>
-<section class="slide" data-n="3">
+<section class="slide illus" data-n="3">
   <div class="label">Underneath it</div>
   <h2>A hand needs a steady body.</h2>
   <p>Posture, balance and both sides of the body working together come first. The hand works at the end of all of that.</p>
-  <svg class="art" viewBox="0 0 1080 600">
-    <rect x="0" y="520" width="1080" height="80" fill="#F0E3DF"/>
-    <rect x="80" y="518" width="920" height="5" rx="2" fill="#E2CDC7"/>
-    <use href="#deskchild" transform="translate(-40 0)"/>
-  </svg>
+  <img class="art" src="../../../design/art/child-desk-side.png" alt="">
   <div class="foot"><span></span><span>3 / 5</span></div>
 </section>
 <section class="slide text alt" data-n="4">

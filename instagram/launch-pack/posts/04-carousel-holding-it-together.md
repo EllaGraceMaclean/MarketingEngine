@@ -31,6 +31,10 @@ A child who copes all day at school and comes apart at home is not behaving wors
 | 6 What helps | WHERE TO BEGIN | The body first, then the conversation. | Something to eat, some movement, a firm hug if they want one, and a little quiet, before any questions about the day. | Text only |
 | 7 Close | INTEGRATE & REGULATE | Curiosity for the behaviour. Compassion for the child. | I work with children aged two to nine, at home and at school, in the Eastern Suburbs. | Text only, with the wordmark |
 
+## Finished slides
+
+`design/04-carousel-holding-it-together-1.png` to `-7.png`. Painted illustrations (Canva) from `design/art`: slide 1 `bag-shoes-floor`, slide 2 `child-desk-side`, slide 3 `child-floor-tired`, slide 4 `child-desk-noise`, slide 5 `parent-child-floor`.
+
 ## Image prompts
 
 All illustrated, never photographic. Each begins with the standard style wording from brand-guide.md (to be written when the launch pack is built).

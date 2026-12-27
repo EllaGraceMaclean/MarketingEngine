@@ -17,7 +17,7 @@ At home and at school, in the Eastern Suburbs.
 
 ## Finished image
 
-`design/12-tile-where-i-work-1.png`. Below the line: Including Watsons Bay, Bondi and Darling Point.
+`design/12-tile-where-i-work-1.png`. Painted illustration: `design/art/home-visit.png` (Canva). Below the line: Including Watsons Bay, Bondi and Darling Point.
 
 ## The photo
 
