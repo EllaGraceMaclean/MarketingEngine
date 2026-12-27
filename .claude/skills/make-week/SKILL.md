@@ -38,20 +38,31 @@ Create `instagram/posts/YYYY-MM-DD/` (the Monday's date). The week holds:
 - Record the result in each file's `checks` line, and set passed files to `checked`.
 - Apply "Could be better" suggestions where they clearly help.
 
-## 4. Package
+## 4. Design
 
-- `canva.csv`: one row per carousel or text tile, with columns `post`, then `slide1_label`, `slide1_headline`, `slide1_body`, and so on for each slide. This is the file Ella loads into Canva Bulk Create.
+Follow `design/README.md`.
+
+- For each carousel and text tile that passed review: copy `design/template.html` into the week's `design` folder, keep the slide types needed, put in the wording exactly as in the post's file, and add drawings from the library (or draw what is missing, in the same style).
+- Export with `design/export-slides.ps1`, then look at every exported image. Fix anything cut off, overlapping or in the wrong font, and export again.
+- For a photo post: if Ella's photo is already in the `design` folder, build and export it. If not, say in the summary which photo she needs to save there, and build it when she has.
+- Do not design a piece that failed review on its wording; fix the wording first. A piece held only because its clinical content awaits Ella (rule E5) is designed, so she can see it while she confirms.
+- List the image files in each post's file.
+
+## 5. Package
+
+- `canva.csv`: one row per carousel or text tile, with columns `post`, then `slide1_label`, `slide1_headline`, `slide1_body`, and so on for each slide. Kept in case Ella wants to rebuild a slide by hand in Canva.
 - `README.md`, the page Ella reads first:
   - a table of the week: day, format, pillar, working title, status;
   - **To film:** each reel with its length and what is needed;
   - **To photograph:** each photo, described in one line;
-  - **To generate in Canva:** how many images, and where the prompts are;
+  - **Finished slides:** where the images are, shown or linked, for her to look through;
+  - **Photos needed:** any photo she must save into the `design` folder before a photo post can be built;
   - **For Ella to confirm:** every piece with `clinical_content: not confirmed`, with the activities listed, so she can confirm or replace them. These stay `drafted` until she does;
   - anything a reviewer flagged as unsure, and any open problem;
   - roughly how long the week's making should take her.
 
-## 5. Hand over
+## 6. Hand over
 
-- Tell Ella the pack is ready, in three or four lines, with a link to the `README.md`.
+- Tell Ella the pack is ready, in three or four lines, with a link to the `README.md`, and show her the finished slides.
 - Wait. When she says which pieces are approved, set those to `approved` and save the week to GitHub with a short description.
 - If she edits the wording herself, suggest `/learn-from-edits` afterwards.

@@ -28,14 +28,17 @@ The usual order: what you see, what is underneath, what helps, where to go next.
 | 6 What helps | | | | |
 | 7 Close | | | | |
 
-## Image prompts
-One per illustrated slide. Each begins with the standard style wording from brand-guide.md, then describes the scene. No realistic faces. If a slide shows an activity a parent will copy, write "Real photo of Ella:" and describe the photo to take instead.
+## Drawings
+One line per illustrated slide: which drawings from the library in `design/README.md` it uses and how they are arranged, or a description of a new drawing to add. No facial features. If a slide shows an activity a parent will copy, write "Real photo of Ella:" and describe the photo to take instead.
 
 - Slide 2:
 - Slide 3:
 
+## Finished slides
+Built with the slide kit and exported to this post's `design` folder. List the image files here once exported.
+
 ## Canva spreadsheet row
-The same slide text, as one row for Canva Bulk Create: label, headline and body for each slide.
+The same slide text as one row in `canva.csv`, kept in case Ella wants to rebuild a slide by hand in Canva.
 
 ## Caption
 

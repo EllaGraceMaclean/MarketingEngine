@@ -14,6 +14,9 @@ checks:                # compliance: pass or fail; voice: pass or fail
 ## The line across the top
 One or two short first-person sentences, like a note or a status update. Twenty words or fewer.
 
+## Finished image
+Built with the slide kit (`slide photo`, or `slide text tile` for a text tile) and exported to this post's `design` folder. For a photo post, Ella saves her photo into that folder first.
+
 ## The photo
 What to take or use: who or what is in it, where, the light. No identifiable children.
 For a text tile, write "none" and give the background colour from brand-guide.md.

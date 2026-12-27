@@ -55,15 +55,15 @@ Source: the practice website, read 26 December 2026.
 - No stock photos of children in therapy.
 - Warm, soft colour. No heavy filters.
 
-## Illustration style for generated images
+## Illustration style
 
-- One consistent drawn style in every image, so the account looks like one hand made it.
-- Simple line illustration with flat fills, in terracotta, deep brown and the blush tones, on a blush background.
-- Children and adults drawn simply, without detailed or realistic faces, so no image could be taken for a real child.
-- A range of children: skin tones, hair, builds.
-- Never photorealistic. Never a real setting that could be read as a real session.
-- Standard wording to begin every image prompt: (to be written and tested in Canva when the Instagram launch pack is built).
-- Behaviours may be illustrated. An activity a parent will copy is shown with a real photo or video of Ella, because generated images often draw body positions incorrectly.
+- Illustrations are drawn by Claude with the slide kit in `/design`, as simple flat shapes. The rules and the drawing library are in `design/README.md`.
+- Colours from the palette above, plus the skin and hair tones in the kit. On a blush background.
+- Children and adults have no facial features, so no figure could be taken for a real child.
+- A range of children across posts: skin tones, hair, builds.
+- Never photorealistic. Never a scene that could be read as a real session.
+- Drawings show situations. An activity a parent will copy is shown with a real photo or video of Ella.
+- If Ella wants a generated image from Canva for a particular post, the same rules apply, and she checks it for accuracy before use.
 
 ## Sizes
 
@@ -74,3 +74,4 @@ Source: the practice website, read 26 December 2026.
 ## Change list
 
 - 26 December 2026: first version, drawn from the website.
+- 26 December 2026: illustrations are now drawn by Claude with the slide kit; Canva image generation is optional.

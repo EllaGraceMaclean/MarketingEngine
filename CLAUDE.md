@@ -7,6 +7,7 @@ This repository produces marketing material for Ella MacLean's paediatric occupa
 1. Read all five files in `/brand`. They are the rules. Where a file here and the plan disagree, `/brand` wins, because Ella keeps it current.
 2. Read `/brand/examples/approved` and `/brand/examples/rejected`. They show what the rules mean in practice.
 3. Use the matching layout in `/templates`. Do not invent a new layout.
+4. Finished slides are built with the slide kit in `/design`; read `design/README.md` before designing. Always look at the exported images before showing them to Ella.
 
 ## Standing rules
 
@@ -35,6 +36,7 @@ Ella is an occupational therapist, not a programmer. Explain in plain language, 
 
 - Step 1 of the build order: this file, `/brand`, `/templates`.
 - Step 2: the eight commands in `/.claude/skills` and the two reviewers in `/.claude/agents`. `/instagram/posts/sample-week` is a test pack, not for publishing.
+- The slide kit in `/design`: Claude designs finished carousel, text tile and photo slides and exports them as images. Canva is optional.
 - Not yet built: the Instagram launch pack, the free guide, the ads.
 
 ## The commands

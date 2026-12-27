@@ -25,10 +25,11 @@ This pack was made to test the commands and the two reviewers. It shows what a r
 
 - You at your car or on the coast path with your kit bag, morning light. Not outside a client's home.
 
-## To generate in Canva
+## Finished slides
 
-- Five illustrations for the carousel. The prompts are in `1-carousel.md`. The standard style wording is not written yet; it comes with the Instagram launch pack.
-- Load `canva.csv` into Bulk Create for the carousel and the text tile.
+- Carousel: `design/slide-1.png` to `slide-7.png`.
+- Text tile: `design/4-flex-1.png`.
+- Photo post: `design/4-flex-2.png` shows the layout with a plain background. Save your photo into `design/` as `photo.jpg` and Claude will finish it.
 
 ## What the reviewers found
 
@@ -47,3 +48,7 @@ Round 2 (after the rewrites):
 ## Not for paid use as written
 
 - The text tile's line speaks about the viewer's child, which Meta does not allow in a paid ad.
+
+## Designed carousel
+
+The seven finished slides are in `design/` as `slide-1.png` to `slide-7.png` (1080 by 1350), with `design/carousel.html` as the source. The illustrations were drawn by Claude as simple shapes in the brand colours, not generated in Canva. Slide 6 shows the four suggestions as a list.

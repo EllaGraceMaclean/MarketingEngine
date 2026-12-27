@@ -122,8 +122,8 @@ CLAUDE.md                 standing rules for every session (read /brand first; n
 ### What leaves the engine
 
 - A weekly pack to read and approve.
-- A spreadsheet file for Canva Bulk Create, which fills the carousel and text templates.
-- Image prompts to paste into Canva's image generator.
+- Finished slides as images, at Instagram size, for carousels, text tiles and photo posts, designed by Claude with the slide kit in `/design`.
+- A spreadsheet file of the slide text, in case Ella wants to rebuild a slide by hand in Canva.
 - Ad text to paste into Google Ads and Meta Ads Manager.
 - Email text to paste into the email tool.
 
@@ -206,17 +206,18 @@ Four formats, so the week does not depend on filming.
 
 | Format | What it is | Best for | Ella's effort |
 |---|---|---|---|
-| **Illustrated carousel** | 5 to 8 slides pairing a short line with an image: what you see, what is underneath, what helps | Explaining a behaviour and what supports it | Low: generate images from the prompts, fill the Canva template |
-| **Photo with a line** | One photo with a short first-person line across the top, like a note or status update | Quick thoughts, observations from the week, availability | Very low: one photo, one line |
+| **Illustrated carousel** | 5 to 8 slides pairing a short line with a drawing: what you see, what is underneath, what helps | Explaining a behaviour and what supports it | Very low: Claude designs the finished slides; Ella checks and uploads |
+| **Photo with a line** | One photo with a short first-person line across the top, like a note or status update | Quick thoughts, observations from the week, availability | Very low: Ella saves one photo into the folder; Claude adds the line |
 | **Reel** | Ella talking to camera or demonstrating an activity, with text on screen | Trust, activities where the movement matters | Medium: filming and trimming |
 | **Text tile** | A single signature line or definition on a brand background | Reinforcing the core ideas; filling gaps | None beyond approval |
 
-### Generated images: how and where
+### Illustrations: how and where
 
-- Claude writes the image prompts; the images are made in Canva's image generator. Claude Code does not produce pictures itself.
-- **Illustrated, not photographic.** A consistent drawn style in the brand colours. Realistic generated photos of children could be taken for real clients, and platforms label realistic generated images.
-- **Behaviours are illustrated; exercises are demonstrated.** Generated images often get body positions wrong. Where the position matters (an activity a parent will copy), use a real photo or reel of Ella demonstrating.
-- Ella checks every generated image for accuracy before it is used; an image that shows a posture or activity incorrectly is discarded.
+- **Claude draws them.** Finished slides are built with the slide kit in `/design` and exported as images. Claude cannot generate photographic or painterly images; it draws simple flat figures and objects in the brand colours.
+- **No faces.** Figures have no facial features, so none could be taken for a real child.
+- **Situations are drawn; exercises are demonstrated.** Where a body position matters (an activity a parent will copy), use a real photo or reel of Ella.
+- **Canva is optional**, for a generated image Ella particularly wants or for adjusting a slide by hand.
+- Ella looks at every finished slide before it is used.
 
 ## 9. Weekly rhythm (5 hours)
 
@@ -226,12 +227,12 @@ Four posts a week plus casual stories: **one illustrated carousel, one photo wit
 |---|---|---|
 | Monday | 30 min | Read the week's pack; approve or ask for changes |
 | One fixed slot | 45 min | Film the reel (two at once in alternate weeks) and take the week's photos |
-| Same day | 75 min | In Canva: generate and check the carousel images, load the spreadsheet into the templates, add the line to the photo post, trim the reel |
+| Same day | 30 min | Look through the finished slides, save the week's photo into the folder for Claude to finish, trim the reel |
 | Same day | 30 min | Schedule everything in Meta Business Suite |
 | Through the week | 60 min | Reply to comments and messages; post one or two stories |
 | Friday | 30 min | Glance at the ad numbers; run `/make-week` for the following week |
 
-A week with no time to film still works: the reel slot becomes a carousel or text tile, and Claude adjusts the pack.
+That is about four and a quarter hours; the time saved from Canva is spare. A week with no time to film still works: the reel slot becomes a carousel or text tile, and Claude adjusts the pack.
 
 ## 10. Paid ads
 
@@ -278,7 +279,7 @@ Instagram follower count is not a target.
 
 1. Create the private repository, `CLAUDE.md`, the five rule files and the templates. Ella reads and corrects the voice guide.
 2. Build the commands and the two reviewers; test them on one sample week.
-3. Instagram launch pack, Canva templates and the illustration style. Ella creates the account. The free guide, its form and emails are ready before the account goes public.
+3. Instagram launch pack, designed with the slide kit. Ella creates the account. The free guide, its form and emails are ready before the account goes public.
 4. Ella sets up Google Business Profile, an email tool, a Meta Business account and a Google Ads account (Claude provides step lists).
 5. First month's calendar and first two weeks of content.
 6. Account goes public. Google Search ads start.
